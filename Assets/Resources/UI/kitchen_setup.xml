@@ -1,0 +1,19 @@
+<ui>
+  <panel id="Backdrop" anchor="middle-center" width="1920" height="1080" background="#2F2A26FF" />
+  <panel id="MainFrame" anchor="middle-center" width="1680" height="860" background="#E9D7BAFF" />
+  <panel id="MenuShell" anchor="top-left" x="180" y="-190" width="560" height="700" background="#FFF3DEFF">
+    <text id="SetupTitle" value="Konyha beállítások" anchor="top-center" y="-72" width="460" height="64" color="#4A2A07FF" fontSize="40" align="middle-center" />
+
+    <button id="KitchenStartButton" text="Játék indítása" event="ui.setup.start" anchor="middle-center" y="120" width="440" height="86" buttonColor="#F4B000FF" textColor="#4A2A07FF" />
+
+    <button id="BurgerPickerToggle" text="Menü burgerek kiválasztása" event="ui.setup.burgerpicker.open" anchor="middle-center" y="18" width="440" height="80" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+
+    <text id="DifficultyTitle" value="Nehézség" anchor="middle-center" y="-64" width="300" height="38" color="#4A2A07FF" fontSize="28" align="middle-center" />
+    <button id="DiffEasyButton" text="Könnyű" event="ui.setup.diff.easy" anchor="middle-center" x="-150" y="-118" width="130" height="62" buttonColor="#F4B000FF" textColor="#4A2A07FF" />
+    <button id="DiffNormalButton" text="Normál" event="ui.setup.diff.normal" anchor="middle-center" y="-118" width="130" height="62" buttonColor="#B8B0A3FF" textColor="#3C362FFF" />
+    <button id="DiffHardButton" text="Nehéz" event="ui.setup.diff.hard" anchor="middle-center" x="150" y="-118" width="130" height="62" buttonColor="#B8B0A3FF" textColor="#3C362FFF" />
+
+    <button id="SetupBackButton" text="Vissza" event="ui.setup.back" anchor="bottom-center" y="56" width="440" height="72" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+  </panel>
+  <panel id="FoodImagePanel" anchor="top-right" x="-160" y="-190" width="920" height="700" background="#2F2E2CFF" backgroundImage="UI/menu_burger" backgroundImagePreserveAspect="true" />
+</ui>

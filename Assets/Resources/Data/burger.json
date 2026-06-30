@@ -1,0 +1,57 @@
+{
+    "McRoyal":  {
+                    "name":  "Sajtos McRoyal",
+                    "active":  true,
+                    "bun":  "Royal zsemle",
+                    "package":  "McRoyal doboz",
+                    "image":  "kitchen_products/mcroyal.png",
+                    "description":  "Marhahúspogácsa szezámmagos zsemlében, 2 db ömlesztett cheddar sajtszelettel, savanyú uborkával, hagymával, ketchuppal és mustárral.",
+                    "notes":  "",
+                    "recipe":  [
+                                   "Royal zsemle teteje",
+                                   "mustár",
+                                   "ketchap",
+                                   "hagyma",
+                                   "uborka",
+                                   "uborka",
+                                   "sajt",
+                                   "húspogácsa",
+                                   "sajt",
+                                   "Royal zsemle alja"
+                               ]
+                },
+    "SB":  {
+               "name":  "Sajtburger",
+               "active":  true,
+               "bun":  "Normál zsemle",
+               "package":  "Sajtburger papír",
+               "image":  "kitchen_products/sb.png",
+               "description":  "Marhahúspogácsa zsemlében, ömlesztett cheddar sajtszelettel, savanyú uborkával, hagymával, ketchuppal és mustárral.",
+               "notes":  "",
+               "recipe":  [
+                              "Normál zsemle teteje",
+                              "mustár",
+                              "ketchap",
+                              "uborka",
+                              "sajt",
+                              "húspogácsa",
+                              "Normál zsemle alja"
+                          ]
+           },
+    "Chickenburger":  {
+                          "name":  "Chickenburger",
+                          "active":  true,
+                          "bun":  "Duplán vágott zsemle",
+                          "package":  "Chickenburger papír",
+                          "image":  "kitchen_products/chickenburger.png",
+                          "description":  "Csirkecombfilé darabokból formázva, pácolva és panírozva, vágott felületű zsemlében, jégsalátával és McChicken® szósszal.",
+                          "notes":  "",
+                          "recipe":  [
+                                         "Duplán vágott zsemle teteje",
+                                         "majonéz",
+                                         "jégsaláta",
+                                         "csirkepogácsa",
+                                         "Duplán vágott zsemle alja"
+                                     ]
+                      }
+}

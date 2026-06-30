@@ -1,0 +1,11 @@
+<ui>
+  <panel id="Backdrop" anchor="middle-center" width="1920" height="1080" background="#2F2A26FF" />
+  <panel id="MainFrame" anchor="middle-center" width="1680" height="860" background="#E9D7BAFF" />
+  <panel id="MenuShell" anchor="top-left" x="180" y="-190" width="560" height="700" background="#FFF3DEFF">
+    <text id="GameTitle" value="BurgerSim" anchor="top-center" y="-74" width="460" height="72" color="#4A2A07FF" fontSize="56" align="middle-center" />
+    <button id="StartButton" text="Játék" event="ui.main.start" anchor="top-center" y="-200" width="440" height="96" buttonColor="#F4B000FF" textColor="#4A2A07FF" />
+    <button id="SettingsButton" text="Beállítások" event="ui.main.settings.toggle" anchor="middle-center" y="-16" width="440" height="96" buttonColor="#D84A3AFF" textColor="#FFF8E7FF" />
+    <button id="QuitButton" text="Kilépés" event="ui.main.quit" anchor="bottom-center" y="120" width="440" height="96" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+  </panel>
+  <panel id="FoodImagePanel" anchor="top-right" x="-160" y="-190" width="920" height="700" background="#2F2E2CFF" backgroundImage="UI/menu_burger" backgroundImagePreserveAspect="true" />
+</ui>

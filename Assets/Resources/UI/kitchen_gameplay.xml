@@ -1,0 +1,66 @@
+﻿<ui>
+  <panel id="KitchenBackdrop" anchor="middle-center" width="1920" height="1080" background="#5FA4D8FF" />
+
+  <button id="KitchenMenuButton" text="Menü" event="ui.kitchen.menu.toggle" anchor="top-left" x="24" y="-24" width="170" height="74" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+
+  <panel id="TopStationsBar" anchor="top-center" y="-72" width="1460" height="116" background="#2F2E2CFF">
+    <button id="StationBuns" text="Zsemlék" event="ui.kitchen.station.buns" anchor="middle-left" x="170" width="240" height="80" buttonColor="#F4B000FF" textColor="#2E2208FF" />
+    <button id="StationPackage" text="Csomagolás" event="ui.kitchen.station.package" anchor="middle-left" x="430" width="240" height="80" buttonColor="#D84A3AFF" textColor="#FFF8E7FF" />
+    <button id="StationTopping" text="Topping" event="ui.kitchen.station.topping" anchor="middle-left" x="690" width="240" height="80" buttonColor="#F4B000FF" textColor="#2E2208FF" />
+    <button id="StationUhc" text="UHC" event="ui.kitchen.station.uhc" anchor="middle-left" x="950" width="240" height="80" buttonColor="#F4B000FF" textColor="#2E2208FF" />
+  </panel>
+
+  <panel id="OrderDisplayPanel" anchor="top-right" x="-100" y="-220" width="430" height="300" background="#171717F2">
+    <text id="OrderDisplayTitle" value="Készítendő burgerek" anchor="top-center" y="-34" width="360" height="44" color="#FFF8E7FF" fontSize="30" align="middle-center" />
+    <text id="OrderDisplayBody" value="1) Sajtos McRoyal\n2) Chickenburger" anchor="middle-center" y="30" width="370" height="190" color="#F4F0E5FF" fontSize="28" align="middle-left" />
+  </panel>
+
+  <panel id="BunsStationPanel" anchor="middle-center" y="-12" width="1920" height="760" background="transparent">
+    <panel id="BunMachinePanel" anchor="middle-center" x="-280" y="22" width="420" height="500" background="#4A4E57FF">
+      <text id="BunMachineTitle" value="Lehúzós gép" anchor="top-center" y="-36" width="300" height="44" color="#F8FAFCFF" fontSize="30" align="middle-center" />
+      <panel id="BunDropZone" anchor="middle-center" y="20" width="300" height="210" background="#D1D5DBFF" />
+      <text id="BunDropText" value="Húzd ide a zsemlét" anchor="middle-center" y="20" width="260" height="120" color="#111827FF" fontSize="26" align="middle-center" />
+      <button id="BunLeverButton" text="Lehúzás" event="ui.kitchen.machine.pull" anchor="bottom-center" y="58" width="260" height="70" buttonColor="#D84A3AFF" textColor="#FFF8E7FF" />
+      <text id="BunMachineState" value="Állapot: üres" anchor="bottom-center" y="14" width="280" height="38" color="#F8FAFCFF" fontSize="22" align="middle-center" />
+    </panel>
+
+    <panel id="ToastMachinePanel" anchor="middle-center" x="180" y="22" width="340" height="500" background="#5C6068FF">
+      <text id="ToastMachineTitle" value="Toast gép" anchor="top-center" y="-36" width="240" height="44" color="#F8FAFCFF" fontSize="30" align="middle-center" />
+      <panel id="ToastDropZone" anchor="middle-center" y="20" width="240" height="210" background="#D1D5DBFF" />
+      <text id="ToastDropText" value="Toastolás" anchor="middle-center" y="20" width="210" height="120" color="#111827FF" fontSize="24" align="middle-center" />
+      <button id="ToastLeverButton" text="Toast" event="ui.kitchen.toast.pull" anchor="bottom-center" y="58" width="220" height="70" buttonColor="#F4B000FF" textColor="#2E2208FF" />
+      <text id="ToastMachineState" value="Állapot: üres" anchor="bottom-center" y="14" width="230" height="38" color="#F8FAFCFF" fontSize="22" align="middle-center" />
+    </panel>
+
+    <panel id="BunPickerPanel" anchor="middle-right" x="-70" y="22" width="430" height="560" background="#0F172AF2">
+      <text id="BunPickerTitle" value="Válassz zsemletípust" anchor="top-center" y="-36" width="360" height="44" color="#FFF8E7FF" fontSize="30" align="middle-center" />
+      <panel id="BunListViewport" anchor="middle-center" y="20" width="370" height="420" background="#1E293BE6" />
+      <text id="BunActionStatus" value="Válassz és húzz zsemlét a gépre" anchor="bottom-center" y="54" width="360" height="62" color="#E2E8F0FF" fontSize="22" align="middle-center" />
+    </panel>
+  </panel>
+
+  <panel id="OtherStationsPlaceholder" anchor="middle-center" y="-12" width="980" height="420" background="#203040E8">
+    <text id="OtherStationsText" value="Ez az állomás még készül.\nVálts vissza a Zsemlék fülre." anchor="middle-center" width="860" height="220" color="#E2E8F0FF" fontSize="38" align="middle-center" />
+  </panel>
+
+  <panel id="MetalTable" anchor="bottom-center" y="0" widthPercent="1" height="230" background="#B7BCC3FF" />
+  <panel id="BurgerSlotLeft" anchor="bottom-center" x="-300" y="38" width="560" height="150" background="#D8DDE3FF" />
+  <panel id="BurgerSlotRight" anchor="bottom-center" x="300" y="38" width="560" height="150" background="#D8DDE3FF" />
+
+  <panel id="KitchenDimOverlay" anchor="middle-center" width="1920" height="1080" background="#0000009C" />
+
+  <panel id="KitchenMenuPanel" anchor="middle-center" width="620" height="520" background="#111827F0">
+    <text id="KitchenMenuTitle" value="Menü" anchor="top-center" y="-54" width="420" height="60" color="#FFF8E7FF" fontSize="44" align="middle-center" />
+    <button id="KitchenContinueButton" text="Játék folytatása" event="ui.kitchen.menu.continue" anchor="middle-center" y="96" width="460" height="84" buttonColor="#F4B000FF" textColor="#2E2208FF" />
+    <button id="KitchenRecipesButton" text="Receptek" event="ui.kitchen.menu.recipes" anchor="middle-center" y="-10" width="460" height="84" buttonColor="#D84A3AFF" textColor="#FFF8E7FF" />
+    <button id="KitchenBackToMainButton" text="Vissza a menübe" event="ui.kitchen.menu.backToMain" anchor="middle-center" y="-116" width="460" height="84" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+  </panel>
+
+  <panel id="RecipesPanel" anchor="middle-center" width="1120" height="760" background="#0F172AF2">
+    <text id="RecipesTitle" value="Kiválasztott burgerek receptjei" anchor="top-center" y="-48" width="840" height="64" color="#FFF8E7FF" fontSize="40" align="middle-center" />
+    <panel id="RecipesBodyPanel" anchor="middle-center" y="16" width="980" height="520" background="#1E293BE6">
+      <panel id="RecipesScrollViewport" anchor="middle-center" width="920" height="480" background="transparent" />
+    </panel>
+    <button id="RecipesBackButton" text="Vissza" event="ui.kitchen.recipes.back" anchor="bottom-center" y="54" width="420" height="76" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+  </panel>
+</ui>

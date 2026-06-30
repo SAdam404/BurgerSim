@@ -1,0 +1,8 @@
+<ui>
+  <panel id="ResultsRoot" anchor="middle-center" width="920" height="1100" background="#0F172AE8">
+    <text id="ResultsTitle" value="Muszak vege" anchor="top-center" y="-120" fontSize="64" color="#FCD34DFF" />
+    <text id="ResultsBody" value="Pontszam: 0\nPontos rendelesek: 0\nHibak: 0" anchor="middle-center" y="-40" fontSize="36" color="#E2E8F0FF" />
+    <button id="RetryButton" text="Ujra" event="ui.results.retry" anchor="bottom-center" y="210" width="360" height="96" buttonColor="#16A34ACC" />
+    <button id="MenuButton" text="Vissza a menuhoz" event="ui.results.menu" anchor="bottom-center" y="90" width="360" height="96" buttonColor="#1D4ED8CC" />
+  </panel>
+</ui>

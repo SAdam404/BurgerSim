@@ -1,0 +1,19 @@
+<ui>
+  <panel id="Backdrop" anchor="middle-center" width="1920" height="1080" background="#2F2A26FF" />
+  <panel id="MainFrame" anchor="middle-center" width="1680" height="860" background="#E9D7BAFF" />
+  <panel id="MenuShell" anchor="top-left" x="180" y="-190" width="560" height="700" background="#FFF3DEFF">
+    <text id="RoleTitle" value="Válaszd ki a szerepet" anchor="top-center" y="-72" width="460" height="64" color="#4A2A07FF" fontSize="40" align="middle-center" />
+
+    <button id="RoleKassza" text="Kassza" anchor="middle-center" x="-120" y="160" width="220" height="86" buttonColor="#808080FF" textColor="#ECECECFF" />
+    <button id="RoleTable" text="Table" anchor="middle-center" x="120" y="160" width="220" height="86" buttonColor="#808080FF" textColor="#ECECECFF" />
+
+    <button id="RoleLobby" text="Lobby" anchor="middle-center" x="-120" y="52" width="220" height="86" buttonColor="#808080FF" textColor="#ECECECFF" />
+    <button id="RoleItalos" text="Italos" anchor="middle-center" x="120" y="52" width="220" height="86" buttonColor="#808080FF" textColor="#ECECECFF" />
+
+    <button id="RoleKonyha" text="Konyha" event="ui.role.konyha" anchor="middle-center" x="-120" y="-56" width="220" height="86" buttonColor="#F4B000FF" textColor="#4A2A07FF" />
+    <button id="RoleBurgonyas" text="Burgonyás" anchor="middle-center" x="120" y="-56" width="220" height="86" buttonColor="#808080FF" textColor="#ECECECFF" />
+
+    <button id="RoleBack" text="Vissza" event="ui.role.back" anchor="bottom-center" y="56" width="440" height="82" buttonColor="#4C443CFF" textColor="#FFF8E7FF" />
+  </panel>
+  <panel id="FoodImagePanel" anchor="top-right" x="-160" y="-190" width="920" height="700" background="#2F2E2CFF" backgroundImage="UI/menu_burger" backgroundImagePreserveAspect="true" />
+</ui>
